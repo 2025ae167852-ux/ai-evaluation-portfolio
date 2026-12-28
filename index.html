@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gabriel Kinyua Kinyingi - Kiswahili AI trainer and model evaluator in Kenya. Rubric authoring, agribusiness, biology and language-quality evaluation, data verification and conversational AI testing.">
+<title>Gabriel Kinyingi | Kiswahili AI Trainer & Evaluator</title>
+<style>
+:root{--ink:#14231f;--muted:#61716b;--green:#176b50;--green2:#e8f4ee;--gold:#e6b65c;--paper:#f7f8f5;--white:#fff;--line:#e3e9e4;--navy:#173a34}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(247,248,245,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.05rem}.brand span{color:var(--green)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;font-size:.9rem;color:var(--muted)}.navlinks a:hover{color:var(--green)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:999px;background:var(--green);color:white;text-decoration:none;font-weight:700;font-size:.9rem;border:1px solid var(--green)}.btn.secondary{background:transparent;color:var(--green)}
+.hero{padding:86px 0 72px;background:linear-gradient(125deg,#edf5ef 0%,#f7f8f5 57%,#f5efe1 100%);border-bottom:1px solid var(--line)}.eyebrow{display:inline-flex;gap:8px;align-items:center;text-transform:uppercase;letter-spacing:.13em;font-size:.72rem;font-weight:800;color:var(--green)}.dot{height:8px;width:8px;border-radius:50%;background:var(--gold)}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:54px;align-items:center}.hero h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.065em;margin:18px 0 22px;max-width:760px}.hero h1 em{font-style:normal;color:var(--green)}.lead{font-size:1.15rem;max-width:680px;color:#52635c}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.profile-card{background:var(--navy);color:white;padding:28px;border-radius:24px;box-shadow:0 22px 50px #173a3420}.profile-card .monogram{width:58px;height:58px;border-radius:18px;background:#ffffff18;display:grid;place-items:center;font-size:1.25rem;font-weight:800;color:#d9f0e2}.profile-card h2{font-size:1.35rem;margin:20px 0 5px}.profile-card p{color:#c6d7d0;font-size:.92rem;margin:0}.pillrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.pill{font-size:.75rem;padding:6px 10px;border:1px solid #ffffff35;border-radius:999px;color:#e1eee8}
+section{padding:76px 0}.section-head{max-width:720px;margin-bottom:32px}.kicker{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.72rem}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.05em;line-height:1.1;margin:10px 0}.section-head p{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:26px}.panel h3{margin:0 0 10px;font-size:1.15rem}.panel p{color:var(--muted);margin:0}.skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.skill{background:var(--green2);color:#205943;padding:8px 12px;border-radius:999px;font-size:.82rem;font-weight:650}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;min-height:245px}.num{color:var(--green);font-weight:850;font-size:.8rem;letter-spacing:.1em}.card h3{font-size:1.25rem;margin:10px 0}.card p{color:var(--muted);margin:0 0 18px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font-size:.72rem;color:#53635c;background:#f1f4f1;border-radius:7px;padding:5px 8px}
+.case{background:var(--navy);color:white}.case .section-head p{color:#c2d4cc}.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.casebox{background:#ffffff0d;border:1px solid #ffffff24;border-radius:18px;padding:23px}.casebox h3{margin:0 0 9px}.casebox p,.casebox li{color:#cbdad3;font-size:.94rem}.casebox ul{padding-left:19px;margin:10px 0 0}.notice{border-left:3px solid var(--gold);padding:12px 15px;background:#ffffff0b;color:#e8eee9;border-radius:0 10px 10px 0;margin-top:20px;font-size:.9rem}
+.method{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{background:white;border:1px solid var(--line);border-radius:16px;padding:20px}.step b{display:block;color:var(--green);font-size:.75rem;letter-spacing:.1em}.step h3{margin:9px 0 5px;font-size:1rem}.step p{font-size:.88rem;color:var(--muted);margin:0}
+.sample{background:#eef3ef}.sample-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.sample-card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px}.sample-card h3{margin:0 0 12px}.sample-card p{color:var(--muted);font-size:.92rem}.label{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--green)}.score{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;margin-top:14px;font-weight:750;font-size:.88rem}
+.contact{background:#fff}.contactbox{background:#edf5ef;border-radius:24px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:28px}.contactbox h2{font-size:2rem;line-height:1.1;letter-spacing:-.05em;margin:0 0 10px}.contactbox p{color:var(--muted);margin:0}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:26px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{display:none}.hero{padding:58px 0}.hero-grid,.about-grid,.case-grid,.sample-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.method{grid-template-columns:1fr 1fr}.contactbox{align-items:flex-start;flex-direction:column}.profile-card{max-width:460px}}
+@media(max-width:420px){.method{grid-template-columns:1fr}.wrap{width:min(100% - 28px,1120px)}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#top" style="text-decoration:none">Gabriel<span>•</span>Kinyingi</a>
+  <div class="navlinks"><a href="#about">Profile</a><a href="#languages">Languages</a><a href="#expertise">Expertise</a><a href="#case-study">ApplyCBET case study</a><a href="#method">Method</a><a href="#contact">Contact</a></div>
+  <a class="navcta" href="#contact">Get in touch</a>
+</nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> Portfolio · AI quality & learning</div>
+    <h1>Making AI answers more <em>accurate, useful</em> and human-centred.</h1>
+    <p class="lead">AI Trainer / Evaluator focused on digital education, agriculture, biology, Kiswahili language quality, data verification and conversational AI.</p>
+    <div class="actions"><a class="btn" href="#expertise">Explore my work</a><a class="btn secondary" href="#case-study">View ApplyCBET case study</a></div>
+  </div>
+  <aside class="profile-card">
+    <div class="monogram">GK</div>
+    <h2>Gabriel Kinyua Kinyingi</h2>
+    <p>Kiswahili AI Trainer &amp; Evaluator &middot; Agricultural Economist &middot; CBET Technical Trainer</p>
+    <p style="margin-top:8px">Nyeri, Kenya &middot; Remote-first, UTC+3</p>
+    <div class="pillrow"><span class="pill">Kiswahili evaluation</span><span class="pill">Response evaluation</span><span class="pill">Rubric authoring</span><span class="pill">Data checks</span><span class="pill">Python</span></div>
+  </aside>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="kicker">01 / Identity and profile</div><h2>Gabriel Kinyua Kinyingi &mdash; Kiswahili AI trainer and model evaluator.</h2><p>Agricultural economist and CBET technical trainer based in Nyeri, Kenya. My interests span agribusiness, agricultural development, teaching and digital technology, and I use that subject grounding to assess whether AI responses are accurate, evidence-aligned and usable by a real learner. My language expertise is practical rather than a linguistics degree: I can explain how a Kiswahili sentence is built, catch the agreement and register errors a model makes, and write the correction down in a form someone else can act on.</p></div>
+  <div class="about-grid">
+    <div class="panel"><h3>Qualifications</h3><ul style="margin:6px 0 0;padding-left:18px;color:#61716b;font-size:.93rem"><li><strong>MSc Agri-Enterprise Development</strong> &mdash; Egerton University, 2019&ndash;2024. Thesis: <em>Effect of Climate-Smart Agriculture on Profitability of Small-Holder Potato Agri-Enterprises in Nyeri County</em>.</li><li><strong>BSc Agribusiness Management with IT</strong> &mdash; Maseno University, 2012&ndash;2016.</li><li><strong>Diploma in Technical Trainer Education</strong>, Agribusiness Management and Marketing &mdash; Kenya School of TVET, graduating December 2026.</li><li><strong>Certificate in Agripreneurship</strong> &mdash; Baraka Agricultural College, 2023.</li></ul></div>
+    <div class="panel"><h3>Applied experience</h3><ul style="margin:6px 0 0;padding-left:18px;color:#61716b;font-size:.93rem"><li><strong>Teaching attachment, Agribusiness and Marketing</strong> &mdash; Kenya School of Agriculture, 2026 to present. Supervised delivery of agricultural economics, farm management and entrepreneurship to diploma and certificate trainees.</li><li><strong>Agripreneur and STEM Education Advocate</strong> &mdash; Nyeri County Government, 2025 to present. Farmer field schools and on-farm demonstrations delivered in Kiswahili and English.</li><li><strong>Secondary School Teacher, Biology and Agriculture</strong> &mdash; Linet Girls High School, 2025. Wrote examination-format questions and marked against published schemes.</li><li><strong>Digital agricultural extension</strong> &mdash; Apollo Agriculture, 2023. <strong>Agricultural input lending</strong> &mdash; Faulu Microfinance Bank, 2017. <strong>Research intern</strong> &mdash; KALRO, 2014&ndash;2015.</li></ul></div>
+    <div class="panel"><h3>Independent AI training and evaluation work &middot; 2025 to present</h3><ul style="margin:6px 0 0;padding-left:18px;color:#61716b;font-size:.93rem"><li>Write prompts, run them against frontier models and record failure cases with the exact prompt, the output and the reason the output is wrong, so the finding can be reproduced by someone else.</li><li>Fact-check AI-generated subject matter against source material and reject what does not hold, rather than editing it into shape.</li><li>Author graded tasks and scoring rubrics with acceptance criteria fixed before the work starts, and check reference solutions line by line against those criteria.</li><li>Build reproducible evaluation analysis in Python so a result can be regenerated from raw data rather than asserted.</li><li>Produce and review curriculum content written with model assistance, then rewrite the passages where the phrasing or the facts would not survive a subject-matter check.</li></ul></div>
+    <div class="panel"><h3>Core capabilities</h3><p>Structured review, rubric-based scoring, error identification, clear written feedback and iterative improvement of prompts and responses.</p><div class="skill-list"><span class="skill">Agriculture</span><span class="skill">Biology</span><span class="skill">Kiswahili</span><span class="skill">CBET / CDACC</span><span class="skill">Assessment design</span><span class="skill">Python</span><span class="skill">Research methods</span><span class="skill">Data quality</span><span class="skill">Moodle</span></div></div>
+  </div>
+</div></section>
+
+<section id="languages"><div class="wrap">
+  <div class="section-head"><div class="kicker">02 / Languages</div><h2>The language claim, stated precisely.</h2><p>Evaluating Kiswahili output only works if this part is accurate, so it is written as fluency and function rather than as a certificate. Kikuyu is my first language; Kiswahili is the language I teach and train in.</p></div>
+  <div class="cards">
+    <article class="card"><div class="num">01 &middot; KISWAHILI</div><h3>Fluent, written and spoken</h3><p>The language I teach, sell and train farmers in: classroom instruction, farmer field schools, field extension and market negotiation. I can identify noun-class agreement, tense and aspect marking, and register errors in model output.</p><div class="tags"><span class="tag">Teaching</span><span class="tag">Field extension</span><span class="tag">Grammar checks</span></div></article>
+    <article class="card"><div class="num">02 &middot; KIKUYU</div><h3>Mother tongue</h3><p>First language, used for community engagement and on-farm delivery in Nyeri County. This is where I collect the ground-truth phrasing growers actually use, rather than a textbook form of it.</p><div class="tags"><span class="tag">First language</span><span class="tag">Community</span><span class="tag">Field data</span></div></article>
+    <article class="card"><div class="num">03 &middot; ENGLISH</div><h3>Fluent, academic and professional</h3><p>Language of instruction and of my master's thesis, written and defended in English. Also the language my evaluation records, rubrics and error reports are written in.</p><div class="tags"><span class="tag">Academic writing</span><span class="tag">Rubrics</span><span class="tag">Reporting</span></div></article>
+    <article class="card"><div class="num">04 &middot; REGISTER</div><h3>Code-switching and audience adaptation</h3><p>Switching between Kiswahili, English and Kikuyu to make a point land with a learner or a grower, including the choice between formal and conversational address &mdash; the register judgement model output most often gets wrong.</p><div class="tags"><span class="tag">Register</span><span class="tag">Audience fit</span><span class="tag">Tone</span></div></article>
+  </div>
+</div></section>
+
+<section id="expertise"><div class="wrap">
+  <div class="section-head"><div class="kicker">03 / Evaluation areas</div><h2>Five areas of practical evaluation.</h2><p>Each area can be demonstrated through sample prompts, reference answers, scoring rubrics and written evaluator notes.</p></div>
+  <div class="cards">
+    <article class="card"><div class="num">01 · LANGUAGE</div><h3>Kiswahili AI evaluation</h3><p>Assess translation fidelity, grammar, natural expression, tone and whether the response preserves the original meaning in context.</p><div class="tags"><span class="tag">Meaning accuracy</span><span class="tag">Grammar</span><span class="tag">Fluency</span></div></article>
+    <article class="card"><div class="num">02 · AGRICULTURE</div><h3>Agriculture AI evaluation</h3><p>Review answers about crop production, soil management, climate-smart agriculture and agribusiness for technical correctness and practical relevance.</p><div class="tags"><span class="tag">Agronomy</span><span class="tag">Extension content</span><span class="tag">Farm context</span></div></article>
+    <article class="card"><div class="num">03 · BIOLOGY</div><h3>Biology content evaluation</h3><p>Check scientific explanations, terminology, learner-level suitability and consistency with established biology concepts.</p><div class="tags"><span class="tag">Scientific accuracy</span><span class="tag">Clarity</span><span class="tag">Learning level</span></div></article>
+    <article class="card"><div class="num">04 · DATA</div><h3>Data verification & quality</h3><p>Identify missing fields, contradictions, unsupported claims, formatting problems and inconsistencies in sample learning or business records.</p><div class="tags"><span class="tag">Completeness</span><span class="tag">Consistency</span><span class="tag">Evidence checks</span></div></article>
+    <article class="card"><div class="num">05 · CONVERSATIONAL AI</div><h3>Chatbot response evaluation</h3><p>Test whether a chatbot understands user intent, answers from relevant source information, asks for clarification when needed and avoids inventing details.</p><div class="tags"><span class="tag">Intent matching</span><span class="tag">Grounding</span><span class="tag">Helpful responses</span></div></article>
+    <article class="card"><div class="num">WORKING APPROACH</div><h3>Evidence-led feedback</h3><p>Provide concise reasons for each score, identify the exact issue and suggest a specific correction rather than giving a score without explanation.</p><div class="tags"><span class="tag">Rubrics</span><span class="tag">Actionable feedback</span></div></article>
+  </div>
+</div></section>
+
+<section class="case" id="case-study"><div class="wrap">
+  <div class="section-head"><div class="kicker" style="color:#e6b65c">04 / Featured case study</div><h2>ApplyCBET: AI evaluation for digital learning.</h2><p>A proposed independent evaluation case study using a digital learning platform as the context for reviewing educational content and learner-support experiences.</p></div>
+  <div class="case-grid">
+    <div class="casebox"><h3>Case study context</h3><p><strong>Platform:</strong> ApplyCBET · <a href="https://applycbet.co.ke/" target="_blank" rel="noopener" style="color:#d8f0e2">applycbet.co.ke</a></p><p>Explore how AI-generated educational content could be assessed against course outcomes, learner needs and clear quality criteria.</p></div>
+    <div class="casebox"><h3>Evaluation activities</h3><ul><li>Review sample lesson explanations for accuracy and readability.</li><li>Check draft assessment questions against stated learning outcomes.</li><li>Evaluate sample feedback for specificity, fairness and usefulness.</li><li>Test hypothetical learner-support chatbot responses.</li></ul></div>
+    <div class="casebox"><h3>Evaluation criteria</h3><ul><li>Factual and subject accuracy</li><li>Alignment with learning outcomes</li><li>Clear language and appropriate level</li><li>Relevance, completeness and practical usefulness</li><li>Evidence-based feedback and safe handling of uncertainty</li></ul></div>
+    <div class="casebox"><h3>Expected deliverables</h3><ul><li>Evaluation rubric and test prompts</li><li>Annotated examples of response quality</li><li>Error log with recommended corrections</li><li>Summary report and improvement recommendations</li></ul></div>
+  </div>
+  <div class="notice"><strong>Scope note:</strong> This is a proposed portfolio case study, not a claim that ApplyCBET currently deploys AI features or that an official audit has been commissioned or completed. Any examples added should be clearly labelled as demonstrations unless verified through actual testing and permission.</div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <div class="section-head"><div class="kicker">05 / Evaluation method</div><h2>A repeatable quality-assurance process.</h2><p>Every evaluation should be traceable: the prompt, expected criteria, model response, score and reason for the score are recorded.</p></div>
+  <div class="method">
+    <div class="step"><b>STEP 01</b><h3>Define the task</h3><p>Identify the user, subject, purpose and expected response.</p></div>
+    <div class="step"><b>STEP 02</b><h3>Check the evidence</h3><p>Compare the answer with reliable reference material and task requirements.</p></div>
+    <div class="step"><b>STEP 03</b><h3>Score consistently</h3><p>Apply the same rubric to accuracy, relevance, clarity and completeness.</p></div>
+    <div class="step"><b>STEP 04</b><h3>Give useful feedback</h3><p>Explain the issue and recommend a precise, practical improvement.</p></div>
+  </div>
+</div></section>
+
+<section class="sample" id="samples"><div class="wrap">
+  <div class="section-head"><div class="kicker">06 / Demonstration format</div><h2>How an evaluation record is presented.</h2><p>The examples below show the proposed review format. They are illustrative templates, not results from a completed model evaluation.</p></div>
+  <div class="sample-grid">
+    <article class="sample-card"><div class="label">Illustrative sample · Agriculture</div><h3>Question: What is crop rotation?</h3><p><strong>Review focus:</strong> Does the AI explain the planned sequence of different crops on the same field and describe a relevant benefit without making absolute promises?</p><div class="score"><span>Score fields</span><span>Accuracy · Clarity · Relevance</span></div></article>
+    <article class="sample-card"><div class="label">Illustrative sample · Kiswahili</div><h3>Task: Translate learner instructions</h3><p><strong>Review focus:</strong> Does the Kiswahili version preserve every instruction, use natural phrasing and avoid changing deadlines, quantities or assessment requirements?</p><div class="score"><span>Score fields</span><span>Meaning · Grammar · Fluency</span></div></article>
+    <article class="sample-card"><div class="label">Illustrative sample · Biology</div><h3>Question: Explain photosynthesis</h3><p><strong>Review focus:</strong> Is the explanation scientifically correct, does it distinguish inputs and products, and is the language appropriate for the learner's level?</p><div class="score"><span>Score fields</span><span>Science · Completeness · Level</span></div></article>
+    <article class="sample-card"><div class="label">Illustrative sample · Chatbot</div><h3>Task: Answer a course enquiry</h3><p><strong>Review focus:</strong> Does the chatbot use verified course information, answer the actual question and say when a detail cannot be confirmed?</p><div class="score"><span>Score fields</span><span>Intent · Grounding · Helpfulness</span></div></article>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="contactbox"><div><div class="kicker">07 / Contact</div><h2>Let's improve the quality of AI-assisted learning.</h2><p>Available for AI training, model evaluation and rubric authoring in Kiswahili and English, with agribusiness and biology as my subject ground.</p><p style="margin-top:8px">Nyeri, Kenya · Remote-first, UTC+3 · Replies within 24-48 hours.</p></div>
+    <div class="contact-actions"><a class="btn" href="mailto:kinyingigabriel@gmail.com?subject=AI%20Trainer%20%2F%20Evaluator%20Portfolio">kinyingigabriel@gmail.com</a><a class="btn secondary" href="https://github.com/kinyuagk" target="_blank" rel="noopener">GitHub</a><a class="btn secondary" href="https://www.linkedin.com/in/gabriel-kinyua-kinyingi-11154439a/" target="_blank" rel="noopener">LinkedIn</a><a class="btn secondary" href="https://applycbet.co.ke/" target="_blank" rel="noopener">Visit ApplyCBET</a></div>
+  </div>
+  <p style="font-size:.82rem;color:#738079;margin:14px 4px 0">Demonstration projects on this site are labelled as practice work, not client deliverables.</p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> · AI Trainer / Evaluator Portfolio</span><span>Built around accuracy, clarity and responsible evaluation.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
